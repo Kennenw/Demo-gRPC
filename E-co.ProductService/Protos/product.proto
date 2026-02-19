@@ -1,0 +1,70 @@
+syntax = "proto3";
+
+option csharp_namespace = "E_co.ProductService";
+
+package product;
+
+service Producter {
+	rpc GetProduct (GetProductRequest) returns (ProductResponse);
+}
+
+message GetProductRequest {
+  int32 id = 1;
+}
+
+message ProductResponse {
+  repeated ProductDTO products = 1;
+}
+
+message ProductDTO {
+  int32 id = 1;
+  string title = 2;
+  string description = 3;
+  string category = 4;
+  double price = 5;
+  double discountPercentage = 6;
+  double rating = 7;
+  int32 stock = 8;
+
+  repeated string tags = 9;
+  string brand = 10;
+  string sku = 11;
+  int32 weight = 12;
+
+  Dimensions dimensions = 13;
+
+  string warrantyInformation = 14;
+  string shippingInformation = 15;
+  string availabilityStatus = 16;
+
+  repeated Review reviews = 17;
+
+  string returnPolicy = 18;
+  int32 minimumOrderQuantity = 19;
+
+  Meta meta = 20;
+
+  repeated string images = 21;
+  string thumbnail = 22;
+}
+
+message Dimensions {
+  double width = 1;
+  double height = 2;
+  double depth = 3;
+}
+
+message Review {
+  int32 rating = 1;
+  string comment = 2;
+  string date = 3; 
+  string reviewerName = 4;
+  string reviewerEmail = 5;
+}
+
+message Meta {
+  string createdAt = 1;
+  string updatedAt = 2;
+  string barcode = 3;
+  string qrCode = 4;
+}

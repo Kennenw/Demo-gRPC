@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LEARN DOT NET\\micro\\E-co\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|d:\\learn dot net\\micro\\e-co\\e-co.productservice\\models\\productlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|solutionrelative:e-co.productservice\\models\\productlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|d:\\learn dot net\\micro\\e-co\\e-co.productservice\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|solutionrelative:e-co.productservice\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|d:\\learn dot net\\micro\\e-co\\e-co.productservice\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|solutionrelative:e-co.productservice\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|d:\\learn dot net\\micro\\e-co\\e-co.productservice\\services\\producterdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|solutionrelative:e-co.productservice\\services\\producterdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|d:\\learn dot net\\micro\\e-co\\e-co.productservice\\services\\producterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C74F70-C219-487E-9522-482A4B0E8640}|E-co.ProductService\\E_co.ProductService.csproj|solutionrelative:e-co.productservice\\services\\producterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 54,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Models\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "E-co.ProductService\\Models\\ProductDTO.cs",
+              "ToolTip": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Models\\ProductDTO.cs",
+              "RelativeToolTip": "E-co.ProductService\\Models\\ProductDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:01:49.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "E-co.ProductService\\Mappings\\MappingProfile.cs",
+              "ToolTip": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "E-co.ProductService\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:00:14.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProducterService.cs",
+              "DocumentMoniker": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Services\\ProducterService.cs",
+              "RelativeDocumentMoniker": "E-co.ProductService\\Services\\ProducterService.cs",
+              "ToolTip": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Services\\ProducterService.cs",
+              "RelativeToolTip": "E-co.ProductService\\Services\\ProducterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:59:28.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProducterDBService.cs",
+              "DocumentMoniker": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Services\\ProducterDBService.cs",
+              "RelativeDocumentMoniker": "E-co.ProductService\\Services\\ProducterDBService.cs",
+              "ToolTip": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Services\\ProducterDBService.cs",
+              "RelativeToolTip": "E-co.ProductService\\Services\\ProducterDBService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:59:26.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductListDTO.cs",
+              "DocumentMoniker": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Models\\ProductListDTO.cs",
+              "RelativeDocumentMoniker": "E-co.ProductService\\Models\\ProductListDTO.cs",
+              "ToolTip": "D:\\LEARN DOT NET\\micro\\E-co\\E-co.ProductService\\Models\\ProductListDTO.cs",
+              "RelativeToolTip": "E-co.ProductService\\Models\\ProductListDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:59:17.619Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
